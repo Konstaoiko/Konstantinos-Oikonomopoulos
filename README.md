@@ -6,7 +6,7 @@ Hi, I'm Konstantinos Oikonomopoulos
 
 🛠️ Tech Stack
 Languages: HTML, CSS, JavaScript, Python, AJAX
-CMS & Tools: Joomla, Photoshop, Laragon (local database)
+CMS & Tools: WordPress, Shopify,Joomla, Photoshop, Laragon (local database)
 Other Skills: Responsive Design, UI/UX basics
 
 🌐 Projects
